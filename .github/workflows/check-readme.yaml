@@ -28,6 +28,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # The current rjags needs JAGS 5; Ubuntu's apt `jags` is JAGS 4.
+      - uses: Morrison-Lab/gha/.github/actions/setup-jags@v3
+
       - uses: r-lib/actions/setup-pandoc@v2
         with:
           pandoc-version: "latest"
