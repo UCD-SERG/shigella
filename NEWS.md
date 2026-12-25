@@ -10,6 +10,11 @@
 * `test-coverage.yaml` now skips the Codecov test-results upload
   until a JUnit XML report exists,
   which stops the "JUnit XML file not found" warning on every PR (#47).
+
+* CI installs JAGS 5, which the current `rjags` requires,
+  and the spellcheck and changed-line lint workflows move to
+  `Morrison-Lab/gha@v3`, which works on the current Ubuntu runners.
+
 * added `.lintr` configuration file
 * Moved helper functions into `R/` subdirectory (#1)
 * simplified spell-check GitHub Action (#3)
