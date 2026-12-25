@@ -86,7 +86,8 @@ jobs:
       
       # following https://app.codecov.io/gh/UCD-SERG/serodynamics/tests/new
       # This uploads a JUnit XML report. The package has no testthat suite yet,
-      # so the step is skipped until a test reporter writes `junit.xml`.
+      # so the step is skipped until a test reporter writes `junit.xml`
+      # somewhere under the repository workspace.
       - name: Upload test results to Codecov
         if: ${{ !cancelled() && hashFiles('**/junit.xml') != '' }}
         uses: codecov/test-results-action@v1
