@@ -14,6 +14,7 @@
 * CI installs JAGS 5, which the current `rjags` requires,
   and the spellcheck and changed-line lint workflows move to
   `Morrison-Lab/gha@v3`, which works on the current Ubuntu runners.
+  CmdStan moves to 2.38.0, since `cmdstanr` no longer accepts 2.36.0.
 
 * added `.lintr` configuration file
 * Moved helper functions into `R/` subdirectory (#1)

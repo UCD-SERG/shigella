@@ -51,7 +51,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cmdstan
-          key: cmdstan-${{ runner.os }}-2.36.0
+          key: cmdstan-${{ runner.os }}-2.38.0
           restore-keys: |
             cmdstan-${{ runner.os }}-
 
@@ -64,7 +64,7 @@ jobs:
           cmdstanr::install_cmdstan(
             cores     = 2,
             overwrite = FALSE,
-            version   = "2.36.0"
+            version   = "2.38.0"
           )
         shell: Rscript {0}
 
