@@ -7,6 +7,9 @@
 ## Bug fixes
 
 ## Internal changes
+* `test-coverage.yaml` now uploads test results to Codecov
+  only when a JUnit XML report exists,
+  which stops the "JUnit XML file not found" warning on every PR (#47).
 * added `.lintr` configuration file
 * Moved helper functions into `R/` subdirectory (#1)
 * simplified spell-check GitHub Action (#3)
